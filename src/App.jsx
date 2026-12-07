@@ -56,14 +56,12 @@ export default function App() {
     <div className="min-h-screen bg-slate-950 text-white">
       <header className="bg-gradient-to-br from-slate-950 via-indigo-950 to-purple-900 px-6 pb-14 pt-12">
         <div className="mx-auto max-w-6xl">
-          <p className="text-sm font-semibold uppercase tracking-widest text-purple-300">
-            Community · Kigali
-          </p>
+        
           <h1 className="mt-2 text-4xl font-extrabold tracking-tight sm:text-5xl">
             Kigali Events Board
           </h1>
           <p className="mt-3 max-w-xl text-purple-100">
-            Explore example events around Kigali. Search, filter, sort and save your favourites.
+            Explore example events around Kigali.
           </p>
 
           <dl className="mt-8 flex flex-wrap gap-3">

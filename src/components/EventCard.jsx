@@ -59,7 +59,7 @@ export default function EventCard({ event, saved, onToggleSaved }) {
           </div>
 
           <h3 className="text-lg font-bold text-slate-950">{event.title}</h3>
-          <p className="text-sm text-slate-600">📍 {event.location}</p>
+          <p className="text-sm text-slate-600"> {event.location}</p>
         </div>
 
         <button
